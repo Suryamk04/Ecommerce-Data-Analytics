@@ -1,4 +1,4 @@
-# Ecommerce Data Analytics Dashboard
+# Ecommerce Data Analysis Dashboard
 
 An interactive Excel dashboard analyzing ecommerce sales performance, customer behavior, and order fulfillment, built using PivotTables, PivotCharts, and slicers.
 
